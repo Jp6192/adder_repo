@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1765275974" />
-    <testcase name="test_addition" classname="test_simple_adder_hidden" file="/mnt/c/Users/Admin/verilog-coding-template/adder_repo/tests/test_simple_adder_hidden.py" lineno="5" time="0.0024390220642089844" sim_time_ns="20.0" ratio_time="8200.007820136852" />
+    <property name="random_seed" value="1765276407" />
+    <testcase name="test_addition" classname="test_simple_adder_hidden" file="/mnt/c/Users/Admin/verilog-coding-template/adder_repo/tests/test_simple_adder_hidden.py" lineno="5" time="0.0024199485778808594" sim_time_ns="20.0" ratio_time="8264.63842364532" />
   </testsuite>
 </testsuites>
